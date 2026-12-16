@@ -1,0 +1,107 @@
+[
+ {
+  "slug": "index",
+  "title": "[테일즈 오브 이터니아 리마스터 공략] 완전 공략집 목차 · 시작하기",
+  "file": "index.html",
+  "chars": 9453,
+  "images": [
+   "img/cover_keyart.jpg",
+   "img/p_%EB%A6%AC%EB%93%9C.jpg",
+   "img/p_%EB%A9%94%EB%A5%B4%EB%94%94.jpg",
+   "img/p_%ED%82%AC.jpg",
+   "img/p_%ED%8C%8C%EB%9D%BC.jpg"
+  ]
+ },
+ {
+  "slug": "part1",
+  "title": "[테일즈 오브 이터니아 리마스터 공략] PART 0 시작하기",
+  "file": "part1.html",
+  "chars": 15737,
+  "images": []
+ },
+ {
+  "slug": "part2",
+  "title": "[테일즈 오브 이터니아 리마스터 공략] PART 1 게임에 필요한 필수 지식",
+  "file": "part2.html",
+  "chars": 84618,
+  "images": [
+   "img/b_boost_menu.jpg",
+   "img/b_custom_menu.jpg",
+   "img/b_gfx_original.jpg",
+   "img/b_gfx_remaster.jpg",
+   "img/b_ss_battle.jpg",
+   "img/b_ss_dungeon_icon.jpg",
+   "img/b_ss_watchtower.jpg",
+   "img/p_%EB%A6%AC%EB%93%9C.jpg",
+   "img/p_%EB%A9%94%EB%A5%B4%EB%94%94.jpg",
+   "img/p_%ED%82%AC.jpg",
+   "img/p_%ED%8C%8C%EB%9D%BC.jpg"
+  ]
+ },
+ {
+  "slug": "part3",
+  "title": "[테일즈 오브 이터니아 리마스터 공략] PART 2 시스템 설명",
+  "file": "part3.html",
+  "chars": 147378,
+  "images": [
+   "img/b_boost_menu.jpg",
+   "img/b_cage_fringe.jpg",
+   "img/b_custom_menu.jpg",
+   "img/b_mystic_arte.jpg",
+   "img/b_ss_battle.jpg"
+  ]
+ },
+ {
+  "slug": "part4",
+  "title": "[테일즈 오브 이터니아 리마스터 공략] PART 3 캐릭터 분석·육성 — 기술 전체표와 비오의·숨은 기술",
+  "file": "part4.html",
+  "chars": 140878,
+  "images": [
+   "img/b_cage_fringe.jpg",
+   "img/b_mystic_arte.jpg",
+   "img/p_%EB%A6%AC%EB%93%9C.jpg",
+   "img/p_%EB%A9%94%EB%A5%B4%EB%94%94.jpg",
+   "img/p_%ED%82%AC.jpg",
+   "img/p_%ED%8C%8C%EB%9D%BC.jpg"
+  ]
+ },
+ {
+  "slug": "part5",
+  "title": "[테일즈 오브 이터니아 리마스터 공략] PART 4 스토리 공략 ① 인페리아 편",
+  "file": "part5.html",
+  "chars": 104011,
+  "images": [
+   "img/b_ss_dungeon_icon.jpg",
+   "img/b_ss_watchtower.jpg"
+  ]
+ },
+ {
+  "slug": "part6",
+  "title": "[테일즈 오브 이터니아 리마스터 공략] PART 4 ② 스토리 공략 ② 셀레스티아 편·인페리아 귀환·엔딩",
+  "file": "part6.html",
+  "chars": 78237,
+  "images": [
+   "img/p_%EB%A9%94%EB%A5%B4%EB%94%94.jpg"
+  ]
+ },
+ {
+  "slug": "part7",
+  "title": "[테일즈 오브 이터니아 리마스터 공략] PART 4 ③ 숨은 던전·숨은 보스·투기장",
+  "file": "part7.html",
+  "chars": 68326,
+  "images": [
+   "img/b_ss_dungeon_icon.jpg"
+  ]
+ },
+ {
+  "slug": "part8",
+  "title": "[테일즈 오브 이터니아 리마스터 공략] PART 5 기타 팁 — 비오의 실전, 최강 장비, 칭호·트로피, 2회차, 용어, 출처",
+  "file": "part8.html",
+  "chars": 196567,
+  "images": [
+   "img/b_boost_menu.jpg",
+   "img/b_custom_menu.jpg",
+   "img/b_mystic_arte.jpg"
+  ]
+ }
+]
